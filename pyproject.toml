@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Tamper Evident Execution Recorder and Deterministic Replay Engine for Agents"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 authors = [{ name = "Nahian Akhtar" }]
 keywords = ["mcp", "agents", "replay", "merkle", "opsec", "audit"]
 
