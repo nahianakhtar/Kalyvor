@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalyvor"
+version = "1.0.0"
+description = "Tamper Evident Execution Recorder and Deterministic Replay Engine for Agents"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Nahian Akhtar" }]
+keywords = ["mcp", "agents", "replay", "merkle", "opsec", "audit"]
+
+[project.scripts]
+kalyvor = "agent_flight_recorder.cli:main"
+afr = "agent_flight_recorder.cli:main"
+afr-mcp = "agent_flight_recorder.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+agent_flight_recorder = ["py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true

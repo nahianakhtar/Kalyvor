@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Kalyvor in research, benchmarks, or production software, please cite it as below."
+type: software
+title: "Kalyvor: Tamper Evident Execution Recorder and Deterministic Replay Engine for Agents"
+version: 1.0.0
+date-released: "2026-12-08"
+license: Apache-2.0
+url: "https://subvenyx.com/notes/Kalyvor.html"
+repository-code: "https://github.com/nahianakhtar/Kalyvor"
+authors:
+  - family-names: "Akhtar"
+    given-names: "Nahian"
+    affiliation: "Subvenyx Systems International"
+    email: "ceo@subvenyx.com"
